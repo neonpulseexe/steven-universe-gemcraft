@@ -1,4 +1,4 @@
-# Steven Universe Mod
+# Steven Universe: Gemcraft
 
 Bring the world of **Steven Universe** into Minecraft Forge **1.20.1**! This mod adds iconic items, custom Pink Diamond armor, organized creative tabs, and configurable settings so you can tailor your gameplay.
 
