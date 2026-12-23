@@ -10,9 +10,13 @@ import net.minecraft.world.item.crafting.Ingredient;
 import java.util.function.Supplier;
 
 public enum ModArmorMaterials implements ArmorMaterial {
-    PINK_DIAMOND("pink_diamond", 40, new int[]{4, 9, 7, 4}, 25,
-            SoundEvents.ARMOR_EQUIP_NETHERITE, 3.5F, 0.15F,
-            () -> Ingredient.of(ModItems.PINK_DIAMOND.get()));
+    PINK_DIAMOND("pink_diamond", 35, new int[]{3, 6, 8, 3}, 25,
+            SoundEvents.ARMOR_EQUIP_DIAMOND, 2.5f, 0.0f,
+            () -> Ingredient.of(ModItems.PINK_DIAMOND.get())), // <-- COMMA here, not ;
+
+    STEVEN("steven", 30, new int[]{3, 6, 8, 3}, 18,
+            SoundEvents.ARMOR_EQUIP_DIAMOND, 2.0f, 0.0f,
+            () -> Ingredient.of(ModItems.PINK_DIAMOND.get())); // <-- SEMICOLON here
 
     private final String name;
     private final int durabilityMultiplier;

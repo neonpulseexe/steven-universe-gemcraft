@@ -1,10 +1,27 @@
 {
   "creativetab.steven_universe_tab": "Steven Universe",
   "creativetab.steven_universe_armor_tab": "Steven Universe: Armatura",
+  "creativetab.steven_universe_combat_tab": "Steven Universe: Utilità e Oggetti di Combattimento",
+  "creativetab.steven_universe_discs_tab": "Steven Universe: Dischi",
+  "creativetab.steven_universe_food_tab": "Steven Universe: Cibo",
+  "creativetab.steven_universe_decorative_tab": "Steven Universe: Oggetti Decorativi",
+  "item.stevenuniverse.gem_rejuvenator": "Rigeneratore di Gemme",
+  "item.stevenuniverse.gem_bubble": "Bolla di Gemma",
+  "item.stevenuniverse.cookie_cat": "Cookie Cat",
+  "item.stevenuniverse.favorite_part_of_other_friends_disc": "Disco musicale",
+  "item.stevenuniverse.favorite_part_of_other_friends_disc.desc": "Parte Preferita Di Other Friends",
+  "dimension.stevenuniverse.beach_city": "Beach City",
+  "item.stevenuniverse.steven_shield": "Scudo di Steven",
   "item.stevenuniverse.pink_diamond": "Diamante Rosa",
   "item.stevenuniverse.rose_sword": "Spada di Rose",
   "item.stevenuniverse.pink_diamond_helmet": "Elmetto di Diamante Rosa",
   "item.stevenuniverse.pink_diamond_chestplate": "Corazza di Diamante Rosa",
   "item.stevenuniverse.pink_diamond_leggings": "Gambali di Diamante Rosa",
-  "item.stevenuniverse.pink_diamond_boots": "Stivali di Diamante Rosa"
+  "item.stevenuniverse.pink_diamond_boots": "Stivali di Diamante Rosa",
+  "item.stevenuniverse.steven_helmet": "Elmetto di Steven",
+  "item.stevenuniverse.steven_chestplate": "Corazza di Steven",
+  "item.stevenuniverse.steven_leggings": "Gambali di Steven",
+  "item.stevenuniverse.steven_boots": "Stivali di Steven",
+  "block.stevenuniverse.beach_city_warp_pad": "Pedana di Teletrasporto per Beach City",
+  "block.stevenuniverse.spinels_injector": "Iniettore di Spinel"
 }

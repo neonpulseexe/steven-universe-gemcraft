@@ -1,10 +1,27 @@
 {
   "creativetab.steven_universe_tab": "Steven Universe",
   "creativetab.steven_universe_armor_tab": "Steven Universe: Armor",
+  "creativetab.steven_universe_combat_tab": "Steven Universe: Utility and Combat Items",
+  "creativetab.steven_universe_discs_tab": "Steven Universe: Discs",
+  "creativetab.steven_universe_food_tab": "Steven Universe: Food",
+  "creativetab.steven_universe_decorative_tab": "Steven Universe: Decorative Items",
+  "item.stevenuniverse.gem_rejuvenator": "Gem Rejuvenator",
+  "item.stevenuniverse.gem_bubble": "Gem Bubble",
+  "item.stevenuniverse.cookie_cat": "Cookie Cat",
+  "item.stevenuniverse.favorite_part_of_other_friends_disc": "Music Disc",
+  "item.stevenuniverse.favorite_part_of_other_friends_disc.desc": "Favorite Part Of Other Friends",
+  "dimension.stevenuniverse.beach_city": "Beach City",
+  "item.stevenuniverse.steven_shield": "Steven's Shield",
   "item.stevenuniverse.pink_diamond": "Pink Diamond",
   "item.stevenuniverse.rose_sword": "Rose's Sword",
   "item.stevenuniverse.pink_diamond_helmet": "Pink Diamond Helmet",
   "item.stevenuniverse.pink_diamond_chestplate": "Pink Diamond Chestplate",
   "item.stevenuniverse.pink_diamond_leggings": "Pink Diamond Leggings",
-  "item.stevenuniverse.pink_diamond_boots": "Pink Diamond Boots"
+  "item.stevenuniverse.pink_diamond_boots": "Pink Diamond Boots",
+  "item.stevenuniverse.steven_helmet": "Steven Helmet",
+  "item.stevenuniverse.steven_chestplate": "Steven Chestplate",
+  "item.stevenuniverse.steven_leggings": "Steven Leggings",
+  "item.stevenuniverse.steven_boots": "Steven Boots",
+  "block.stevenuniverse.beach_city_warp_pad": "Wrap Pad For Beach City",
+  "block.stevenuniverse.spinels_injector": "Spinel's Injector"
 }

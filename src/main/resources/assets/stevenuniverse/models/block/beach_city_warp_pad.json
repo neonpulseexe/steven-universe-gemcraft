@@ -1,0 +1,21 @@
+{
+  "textures": {
+    "top": "stevenuniverse:block/beach_city_warp_pad",
+    "side": "stevenuniverse:block/beach_city_warp_pad_side",
+    "particle": "stevenuniverse:block/beach_city_warp_pad_side"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 4, 16],
+      "faces": {
+        "up":    { "uv": [0, 0, 16, 16],  "texture": "#top" },
+        "down":  { "uv": [0, 0, 16, 16],  "texture": "#side" },
+        "north": { "uv": [0, 12, 16, 16], "texture": "#side" },
+        "south": { "uv": [0, 12, 16, 16], "texture": "#side" },
+        "west":  { "uv": [0, 12, 16, 16], "texture": "#side" },
+        "east":  { "uv": [0, 12, 16, 16], "texture": "#side" }
+      }
+    }
+  ]
+}

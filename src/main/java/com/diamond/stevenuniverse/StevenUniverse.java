@@ -1,7 +1,9 @@
 package com.diamond.stevenuniverse;
 
-import com.diamond.stevenuniverse.item.ModCreativeTabs;
+import com.diamond.stevenuniverse.block.ModBlocks;
+import com.diamond.stevenuniverse.item.ModCreativeModeTabs;
 import com.diamond.stevenuniverse.item.ModItems;
+import com.diamond.stevenuniverse.sound.ModSounds;
 import com.mojang.logging.LogUtils;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
@@ -27,7 +29,9 @@ public class StevenUniverse {
 
         // Register items
         ModItems.register(modEventBus);
-        ModCreativeTabs.register(modEventBus);
+        ModCreativeModeTabs.register(modEventBus);
+        ModBlocks.register(modEventBus);
+        ModSounds.register(modEventBus);
         context.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
         modEventBus.addListener(this::commonSetup);
         modEventBus.addListener(this::addCreative);
